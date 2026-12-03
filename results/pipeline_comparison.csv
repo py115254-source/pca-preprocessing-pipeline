@@ -1,0 +1,3 @@
+Pipeline,Features Used,Test Accuracy (%),Training Time (sec)
+Raw Features + LogisticRegression,4096,97.5,0.2875
+PCA (95% Variance) + LogisticRegression,110,97.5,0.9014
